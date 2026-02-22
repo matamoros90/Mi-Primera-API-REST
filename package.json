@@ -1,0 +1,13 @@
+{
+  "name": "mi-primera-api-rest-taskflow",
+  "version": "1.0.0",
+  "description": "API REST en memoria con arquitectura por capas: Controller -> Service -> Repository -> Model",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
